@@ -1,0 +1,10 @@
+*.o
+TMAA
+main
+data/*
+logs/*
+reports/*
+
+!data/.gitkeep
+!logs/.gitkeep
+!reports/.gitkeep

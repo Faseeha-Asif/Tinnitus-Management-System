@@ -84,7 +84,7 @@ The application includes basic hardcoded administrator authentication for demons
 **Default credentials:**
 
 - Username: `admin`
-- Password: `1234`
+- Password: `12345`
 
 These credentials are for academic demonstration only and are not suitable for production use.
 
